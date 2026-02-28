@@ -1,0 +1,342 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 768
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:51.72,0:00:52.64,Default,,0,0,0,,Out of the way!
+Dialogue: 0,0:00:52.76,0:00:54.80,Default,,0,0,0,,Come on, people, move it or lose it!
+Dialogue: 0,0:00:54.92,0:00:55.76,Default,,0,0,0,,- What the--\N- Stop that!
+Dialogue: 0,0:00:55.88,0:00:58.20,Default,,0,0,0,,It's a Kids Next Door\Nemergency here!
+Dialogue: 0,0:00:59.48,0:01:01.64,Default,,0,0,0,,Move... move... move... move!
+Dialogue: 0,0:01:07.32,0:01:08.56,Default,,0,0,0,,Sorry, I'm late, Numbuh 2.
+Dialogue: 0,0:01:08.68,0:01:09.80,Default,,0,0,0,,Where have you been?
+Dialogue: 0,0:01:09.92,0:01:12.32,Default,,0,0,0,,I had to give your place\Nin line to someone else.
+Dialogue: 0,0:01:12.56,0:01:13.72,Default,,0,0,0,,Hi!
+Dialogue: 0,0:01:14.16,0:01:15.28,Default,,0,0,0,,You what?
+Dialogue: 0,0:01:15.48,0:01:17.32,Default,,0,0,0,,Well, you're not\Nthe only one excited
+Dialogue: 0,0:01:17.44,0:01:20.16,Default,,0,0,0,,about the grand opening\Nof the all-cheese restaurant.
+Dialogue: 0,0:01:20.28,0:01:21.56,Default,,0,0,0,,You better get\Nto the back of the line
+Dialogue: 0,0:01:21.68,0:01:23.44,Default,,0,0,0,,before even more people show up.
+Dialogue: 0,0:01:23.56,0:01:26.68,Default,,0,0,0,,I-I can't believe you!
+Dialogue: 0,0:01:27.96,0:01:28.88,Default,,0,0,0,,Fine!
+Dialogue: 0,0:01:29.00,0:01:31.48,Default,,0,0,0,,Maybe I'll find a real friend\Nat the end of the line.
+Dialogue: 0,0:01:34.80,0:01:36.56,Default,,0,0,0,,You actually believed me?
+Dialogue: 0,0:01:37.88,0:01:38.92,Default,,0,0,0,,Come on.
+Dialogue: 0,0:01:39.04,0:01:41.68,Default,,0,0,0,,You know I'd never let someone\Ntake your place in line.
+Dialogue: 0,0:01:41.80,0:01:42.84,Default,,0,0,0,,Aw.
+Dialogue: 0,0:01:44.08,0:01:45.92,Default,,0,0,0,,You and your cruddy jokes.
+Dialogue: 0,0:01:46.08,0:01:48.56,Default,,0,0,0,,I ought to put you\Nin a figure-four leg lock
+Dialogue: 0,0:01:48.68,0:01:51.32,Default,,0,0,0,,and twist until\Nyour lousy kneecaps pop.
+Dialogue: 0,0:01:51.44,0:01:52.56,Default,,0,0,0,,Hey!
+Dialogue: 0,0:01:52.68,0:01:54.36,Default,,0,0,0,,- Finally!\N- You don't understand!
+Dialogue: 0,0:01:55.96,0:01:58.96,Default,,0,0,0,,It's exactly what I thought\Nheaven would look like.
+Dialogue: 0,0:01:59.08,0:02:01.04,Default,,0,0,0,,But with even more cheese.
+Dialogue: 0,0:02:02.00,0:02:03.16,Default,,0,0,0,,Where should we sit?
+Dialogue: 0,0:02:03.28,0:02:05.80,Default,,0,0,0,,- Hmm, how about over --\N- This way.
+Dialogue: 0,0:02:10.20,0:02:12.40,Default,,0,0,0,,I'm not so sure about this place.
+Dialogue: 0,0:02:12.52,0:02:14.80,Default,,0,0,0,,It's crawling with adults.
+Dialogue: 0,0:02:14.96,0:02:15.80,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:02:15.92,0:02:17.32,Default,,0,0,0,,Everyone's just here\Nto have some cheese
+Dialogue: 0,0:02:17.44,0:02:18.72,Default,,0,0,0,,and enjoy themselves.
+Dialogue: 0,0:02:18.84,0:02:20.64,Default,,0,0,0,,Hello! Bon soir.
+Dialogue: 0,0:02:20.76,0:02:23.04,Default,,0,0,0,,I am Jacques.\NI will be your waiter tonight.
+Dialogue: 0,0:02:23.16,0:02:24.56,Default,,0,0,0,,May I suggest to you the...
+Dialogue: 0,0:02:24.68,0:02:26.52,Default,,0,0,0,,Cheese fries!\NI'll have the cheese fries.
+Dialogue: 0,0:02:26.64,0:02:30.84,Default,,0,0,0,,Uh... and did you want\Ncheese with your fries?
+Dialogue: 0,0:02:31.00,0:02:34.36,Default,,0,0,0,,Well, duh!\NThey're cheese fries, right?
+Dialogue: 0,0:02:35.60,0:02:39.44,Default,,0,0,0,,1,000 apologies, but we are\Nout of the cheese fries.
+Dialogue: 0,0:02:40.32,0:02:43.04,Default,,0,0,0,,Then I'll just have\Nthe mozzarella sticks.
+Dialogue: 0,0:02:43.92,0:02:48.08,Default,,0,0,0,,And would monsieur care for\Nmozzarella in the sticks?
+Dialogue: 0,0:02:49.76,0:02:50.72,Default,,0,0,0,,Yes.
+Dialogue: 0,0:02:51.28,0:02:55.00,Default,,0,0,0,,Mozzarella would be nice\Nwith my mozzarella sticks!
+Dialogue: 0,0:02:56.28,0:03:00.84,Default,,0,0,0,,Alas, monsieur, but we are\Nalso out of the mozzarella.
+Dialogue: 0,0:03:01.32,0:03:03.72,Default,,0,0,0,,Ugh... you order, Numbuh 2.
+Dialogue: 0,0:03:03.88,0:03:07.12,Default,,0,0,0,,Okay, I'd like a nice big\Nslice of cheesecake, please.
+Dialogue: 0,0:03:08.00,0:03:10.68,Default,,0,0,0,,Would you like\Ncheese in the cheese--
+Dialogue: 0,0:03:10.80,0:03:13.04,Default,,0,0,0,,Now, just hold on a second, bub!
+Dialogue: 0,0:03:13.16,0:03:16.40,Default,,0,0,0,,What kind of cruddy\Ncheese joint is this, anyway?
+Dialogue: 0,0:03:16.52,0:03:18.12,Default,,0,0,0,,I am so sorry.
+Dialogue: 0,0:03:18.40,0:03:20.48,Default,,0,0,0,,Since the cheese Shogun has arrived
+Dialogue: 0,0:03:20.60,0:03:24.36,Default,,0,0,0,,we have been forced to give\Nhim all of our cheese as tribute.
+Dialogue: 0,0:03:24.64,0:03:26.68,Default,,0,0,0,,Cheese Shogun, wha?
+Dialogue: 0,0:03:26.80,0:03:27.60,Default,,0,0,0,,Oh, relax, Numbuh 4.
+Dialogue: 0,0:03:27.72,0:03:30.44,Default,,0,0,0,,We'll just order some burgers\Nand put our own cheese on 'em.
+Dialogue: 0,0:03:31.24,0:03:32.72,Default,,0,0,0,,I never go anywhere without...
+Dialogue: 0,0:03:32.84,0:03:34.76,Default,,0,0,0,,No, no, no. Monsieur,\Nthey'll come back!
+Dialogue: 0,0:03:37.00,0:03:40.00,Default,,0,0,0,,Run for your lives!
+Dialogue: 0,0:03:42.92,0:03:43.92,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:03:49.80,0:03:51.28,Default,,0,0,0,,My cheese!
+Dialogue: 0,0:03:53.76,0:03:55.36,Default,,0,0,0,,Cheese ninjas!
+Dialogue: 0,0:03:56.32,0:03:57.84,Default,,0,0,0,,We don't want any trouble, guys.
+Dialogue: 0,0:03:57.96,0:04:00.28,Default,,0,0,0,,We're just here to eat some cheese.
+Dialogue: 0,0:04:01.28,0:04:03.40,Default,,0,0,0,,Eat cheese?
+Dialogue: 0,0:04:03.56,0:04:04.64,Default,,0,0,0,,Take them!
+Dialogue: 0,0:04:11.60,0:04:12.44,Default,,0,0,0,,Hey, come on!
+Dialogue: 0,0:04:12.80,0:04:14.84,Default,,0,0,0,,Ow! Careful, careful, now!
+Dialogue: 0,0:04:14.96,0:04:16.24,Default,,0,0,0,,Quit pushing.
+Dialogue: 0,0:04:20.20,0:04:23.48,Default,,0,0,0,,Forgive the disturbance,\Noh, exalted one,
+Dialogue: 0,0:04:23.60,0:04:26.48,Default,,0,0,0,,but these two vermin\Nwere apprehended
+Dialogue: 0,0:04:26.60,0:04:29.08,Default,,0,0,0,,attempting to... um...
+Dialogue: 0,0:04:29.32,0:04:32.40,Default,,0,0,0,,eat some of your lordship's cheese.
+Dialogue: 0,0:04:32.52,0:04:34.12,Default,,0,0,0,,What?
+Dialogue: 0,0:04:34.24,0:04:36.12,Default,,0,0,0,,Impudent fools!
+Dialogue: 0,0:04:36.24,0:04:40.12,Default,,0,0,0,,You dare eat that which\Nis more valuable than gold?
+Dialogue: 0,0:04:40.28,0:04:42.68,Default,,0,0,0,,Um, yeah, I do it all the time.
+Dialogue: 0,0:04:42.88,0:04:45.16,Default,,0,0,0,,In fact, if you'll just\Nhand over my Swiss you got there
+Dialogue: 0,0:04:45.28,0:04:46.64,Default,,0,0,0,,- I'll show you how...\N- Silence!
+Dialogue: 0,0:04:47.12,0:04:49.96,Default,,0,0,0,,He who controls the cheese\Ncontrols the world!
+Dialogue: 0,0:04:50.08,0:04:54.56,Default,,0,0,0,,All mankind quakes\Nat the power of cheese.
+Dialogue: 0,0:04:54.84,0:04:59.36,Default,,0,0,0,,And I, Shogun Roquefort,\Nmaster of mozzarella,
+Dialogue: 0,0:04:59.48,0:05:02.72,Default,,0,0,0,,baron of brie,\Ncommander of camembert...
+Dialogue: 0,0:05:03.72,0:05:06.20,Default,,0,0,0,,More like the loony of Limburger.
+Dialogue: 0,0:05:07.08,0:05:08.24,Default,,0,0,0,,Enough!
+Dialogue: 0,0:05:08.36,0:05:13.08,Default,,0,0,0,,Throw these cheese-eating\Nparasites into the mines!
+Dialogue: 0,0:05:13.20,0:05:15.96,Default,,0,0,0,,Mines?\NJust give me back my cheese!
+Dialogue: 0,0:05:16.44,0:05:18.96,Default,,0,0,0,,I'm warning you!\NGive me back my...
+Dialogue: 0,0:05:26.92,0:05:28.76,Default,,0,0,0,,Come on! Grate faster!
+Dialogue: 0,0:05:29.16,0:05:31.52,Default,,0,0,0,,Time is cheese! Move it, move it!
+Dialogue: 0,0:05:31.64,0:05:32.92,Default,,0,0,0,,Go. Hurry up!
+Dialogue: 0,0:05:33.04,0:05:34.28,Default,,0,0,0,,Believe in it.
+Dialogue: 0,0:05:34.40,0:05:35.68,Default,,0,0,0,,Move it! Hurry it up!
+Dialogue: 0,0:05:35.80,0:05:37.60,Default,,0,0,0,,By order of cheese Shogun, move it!
+Dialogue: 0,0:05:37.72,0:05:39.64,Default,,0,0,0,,Let's go! Come on, move it!
+Dialogue: 0,0:05:39.76,0:05:41.76,Default,,0,0,0,,Come on! Faster, faster!
+Dialogue: 0,0:05:41.88,0:05:43.92,Default,,0,0,0,,- Work, work harder!\N- Move it!
+Dialogue: 0,0:05:45.00,0:05:47.40,Default,,0,0,0,,The coast is clear. Come on.
+Dialogue: 0,0:05:49.80,0:05:51.08,Default,,0,0,0,,Let's get out of here.
+Dialogue: 0,0:05:51.20,0:05:52.88,Default,,0,0,0,,Which way is out of here?
+Dialogue: 0,0:05:53.00,0:05:55.36,Default,,0,0,0,,Oh, I'll just give you directions.
+Dialogue: 0,0:05:55.48,0:05:57.96,Default,,0,0,0,,Hey, thanks, that would be gre--
+Dialogue: 0,0:06:03.32,0:06:05.28,Default,,0,0,0,,Numbuh 4, this way!
+Dialogue: 0,0:06:08.16,0:06:09.48,Default,,0,0,0,,Stop them!
+Dialogue: 0,0:06:10.24,0:06:12.00,Default,,0,0,0,,Come on, come on, let's go.
+Dialogue: 0,0:06:26.36,0:06:27.84,Default,,0,0,0,,So long, suckers!
+Dialogue: 0,0:06:27.96,0:06:30.00,Default,,0,0,0,,Gouda know ya!
+Dialogue: 0,0:06:30.12,0:06:31.16,Default,,0,0,0,,Uh, Numbuh 2...
+Dialogue: 0,0:06:31.28,0:06:32.88,Default,,0,0,0,,Wait, wait, I got another one.
+Dialogue: 0,0:06:33.00,0:06:35.64,Default,,0,0,0,,See ya! Wouldn't wanna brie ya!
+Dialogue: 0,0:06:35.76,0:06:36.76,Default,,0,0,0,,Numbuh 2!
+Dialogue: 0,0:06:36.88,0:06:37.84,Default,,0,0,0,,What?
+Dialogue: 0,0:07:00.80,0:07:02.24,Default,,0,0,0,,Which way, which way?
+Dialogue: 0,0:07:02.36,0:07:03.96,Default,,0,0,0,,- Left!\N- No, right!
+Dialogue: 0,0:07:04.08,0:07:05.80,Default,,0,0,0,,Your other right!
+Dialogue: 0,0:07:16.84,0:07:19.92,Default,,0,0,0,,Uh, does that thing look familiar?
+Dialogue: 0,0:07:20.24,0:07:23.32,Default,,0,0,0,,Kind of... and so do they.
+Dialogue: 0,0:07:25.28,0:07:29.00,Default,,0,0,0,,Um, you guys aren't mad\Nabout that brie joke, are you?
+Dialogue: 0,0:07:41.96,0:07:46.44,Default,,0,0,0,,Unless you want to be fondue,\Neverybody out!
+Dialogue: 0,0:07:57.24,0:07:58.16,Default,,0,0,0,,Now, which way?
+Dialogue: 0,0:07:58.56,0:07:59.88,Default,,0,0,0,,I know... this way!
+Dialogue: 0,0:08:00.00,0:08:01.00,Default,,0,0,0,,Oh, no, you don't.
+Dialogue: 0,0:08:01.12,0:08:02.80,Default,,0,0,0,,This time we're going my way.
+Dialogue: 0,0:08:02.92,0:08:05.68,Default,,0,0,0,,If you want to find the exit,\Nyou'll follow me.
+Dialogue: 0,0:08:05.80,0:08:07.20,Default,,0,0,0,,Come on, everyone.
+Dialogue: 0,0:08:09.00,0:08:10.88,Default,,0,0,0,,Who's trying to find the exit?
+Dialogue: 0,0:08:18.44,0:08:23.12,Default,,0,0,0,,All right, Shogun,\Nit's the end of the party, havarti.
+Dialogue: 0,0:08:23.24,0:08:27.24,Default,,0,0,0,,You know, they say\Nthe moon is made of cheese.
+Dialogue: 0,0:08:27.60,0:08:30.68,Default,,0,0,0,,Imagine all that cheese,
+Dialogue: 0,0:08:30.80,0:08:33.88,Default,,0,0,0,,mine to control,\Nwith no obnoxious children
+Dialogue: 0,0:08:34.00,0:08:36.60,Default,,0,0,0,,to tear down my cheesy dynasty.
+Dialogue: 0,0:08:36.72,0:08:38.40,Default,,0,0,0,,You know why I'm here.
+Dialogue: 0,0:08:38.52,0:08:40.60,Default,,0,0,0,,Oh, I'm sorry.
+Dialogue: 0,0:08:40.72,0:08:43.56,Default,,0,0,0,,Is this what you came back for?
+Dialogue: 0,0:08:46.88,0:08:49.24,Default,,0,0,0,,Mmm. I'm eating your cheese.
+Dialogue: 0,0:08:49.88,0:08:50.76,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:08:50.88,0:08:54.08,Default,,0,0,0,,That's it! Let's cut the cheese!
+Dialogue: 0,0:08:54.48,0:08:56.00,Default,,0,0,0,,Bring it on!
+Dialogue: 0,0:09:09.20,0:09:11.36,Default,,0,0,0,,I knew I picked the right way.
+Dialogue: 0,0:09:11.48,0:09:13.84,Default,,0,0,0,,That knucklehead Numbuh 2\Nprobably ended up
+Dialogue: 0,0:09:13.96,0:09:17.44,Default,,0,0,0,,right in the middle of that\Ncrazy Shogun's throne room.
+Dialogue: 0,0:09:18.96,0:09:21.28,Default,,0,0,0,,Oh, crud!
+Dialogue: 0,0:09:24.00,0:09:25.92,Default,,0,0,0,,Backup's here, Numbuh 2.
+Dialogue: 0,0:09:26.28,0:09:27.40,Default,,0,0,0,,Numbuh 2?
+Dialogue: 0,0:09:27.84,0:09:29.92,Default,,0,0,0,,You... you...
+Dialogue: 0,0:09:30.56,0:09:33.36,Default,,0,0,0,,You beat the cheese Shogun?
+Dialogue: 0,0:09:33.72,0:09:35.04,Default,,0,0,0,,That's right!
+Dialogue: 0,0:09:35.16,0:09:38.68,Default,,0,0,0,,I have defeated that\Npathetic pile of parmesan,
+Dialogue: 0,0:09:38.80,0:09:41.92,Default,,0,0,0,,and once I rebuild\Nthe cheese mines, I...
+Dialogue: 0,0:09:42.04,0:09:46.32,Default,,0,0,0,,Numbuh 2, will be the most\Npowerful cheese Shogun ever!
+Dialogue: 0,0:09:46.48,0:09:49.32,Default,,0,0,0,,No one shall eat\Nmy precious cheese ever again!
+Dialogue: 0,0:09:49.44,0:09:52.84,Default,,0,0,0,,And there's nothing\Nyou can do to stop me.
+Dialogue: 0,0:09:54.00,0:09:56.08,Default,,0,0,0,,Don't make me fight you, Numbuh 2.
+Dialogue: 0,0:09:56.40,0:09:57.96,Default,,0,0,0,,We're friends, remember?
+Dialogue: 0,0:09:58.08,0:09:59.60,Default,,0,0,0,,Fool!
+Dialogue: 0,0:09:59.72,0:10:01.44,Default,,0,0,0,,Prepare to...
+Dialogue: 0,0:10:07.92,0:10:09.80,Default,,0,0,0,,You should see your face!
+Dialogue: 0,0:10:15.84,0:10:17.60,Default,,0,0,0,,You actually believed me.
+Dialogue: 0,0:10:19.48,0:10:21.96,Default,,0,0,0,,You've got to admit,\Nthat was kind of funny.
+Dialogue: 0,0:10:28.12,0:10:29.68,Default,,0,0,0,,So, tell me,
+Dialogue: 0,0:10:29.84,0:10:32.08,Default,,0,0,0,,how did you beat the Shogun?
+Dialogue: 0,0:10:32.20,0:10:33.92,Default,,0,0,0,,Aw, it was easy.
+Dialogue: 0,0:10:34.04,0:10:36.12,Default,,0,0,0,,First, he tried to use\Nstilton style on me,
+Dialogue: 0,0:10:36.24,0:10:39.12,Default,,0,0,0,,but I easily countered with\Nmy pepper-jack power punch
+Dialogue: 0,0:10:39.24,0:10:42.12,Default,,0,0,0,,I mean, sure, he thought he had me\Nwith a Cavaralli's blast
+Dialogue: 0,0:10:42.24,0:10:43.60,Default,,0,0,0,,but he was nowhere near fast enough
+Dialogue: 0,0:10:43.72,0:10:46.40,Default,,0,0,0,,to block my extra-sharp\Ncheddar chop, or my...
+Dialogue: 0,0:10:46.52,0:10:47.40,Default,,0,0,0,,He hit his head on the ceiling
+Dialogue: 0,0:10:47.52,0:10:49.12,Default,,0,0,0,,when he jumped up\Nin the air, didn't he?
+Dialogue: 0,0:10:49.68,0:10:51.20,Default,,0,0,0,,Well, yeah.
+Dialogue: 0,0:10:51.32,0:10:52.36,Default,,0,0,0,,But if he hadn't,
+Dialogue: 0,0:10:52.48,0:10:55.76,Default,,0,0,0,,he would have had to face\Nmy gruyëre grapple grip,
+Dialogue: 0,0:10:55.88,0:10:59.76,Default,,0,0,0,,and my Fougeru foot fury,\Nand my St. Andre shin...
+Dialogue: 0,0:11:43.52,0:11:46.44,Default,,0,0,0,,This morning in England's\NBrainbridge University,
+Dialogue: 0,0:11:46.56,0:11:49.16,Default,,0,0,0,,staff and students alike\Neagerly await the arrival
+Dialogue: 0,0:11:49.28,0:11:51.16,Default,,0,0,0,,of a local 10-year-old boy
+Dialogue: 0,0:11:51.28,0:11:53.84,Default,,0,0,0,,who's been accepted to this\Nprestigious university.
+Dialogue: 0,0:11:53.96,0:11:55.96,Default,,0,0,0,,A university official\Nis quoted as saying,
+Dialogue: 0,0:11:56.08,0:11:58.28,Default,,0,0,0,,"this youngster has\Nan exceptional brain,
+Dialogue: 0,0:11:58.40,0:12:01.08,Default,,0,0,0,,and we can't wait\Nto get our hands on it."
+Dialogue: 0,0:12:01.48,0:12:03.20,Default,,0,0,0,,Okay, everybody ready?
+Dialogue: 0,0:12:03.36,0:12:05.24,Default,,0,0,0,,- Yeah!\N- Yeah, like, Come on.
+Dialogue: 0,0:12:10.16,0:12:12.00,Default,,0,0,0,,All right, team, let's move out.
+Dialogue: 0,0:12:12.12,0:12:13.00,Default,,0,0,0,,We have a code red...
+Dialogue: 0,0:12:13.12,0:12:15.48,Default,,0,0,0,,Hold up. This is our day off.
+Dialogue: 0,0:12:15.60,0:12:17.68,Default,,0,0,0,,But it's critically important,\NNumbuh 5.
+Dialogue: 0,0:12:17.80,0:12:19.92,Default,,0,0,0,,A kid has been\Naccepted into college.
+Dialogue: 0,0:12:22.00,0:12:24.32,Default,,0,0,0,,Sorry... spider. You were saying?
+Dialogue: 0,0:12:24.44,0:12:25.76,Default,,0,0,0,,I was saying...
+Dialogue: 0,0:12:25.92,0:12:29.72,Default,,0,0,0,,There is no way Numbuh 5\Nis giving up her beach day
+Dialogue: 0,0:12:29.84,0:12:33.76,Default,,0,0,0,,because some stupid kid is\Ngoing to some stupid college.
+Dialogue: 0,0:12:33.92,0:12:35.28,Default,,0,0,0,,Yeah, what's the big deal?
+Dialogue: 0,0:12:35.40,0:12:36.80,Default,,0,0,0,,Are you all blind?
+Dialogue: 0,0:12:36.92,0:12:38.44,Default,,0,0,0,,Adults can't stand the idea
+Dialogue: 0,0:12:38.56,0:12:40.28,Default,,0,0,0,,that a kid can be smarter than them,
+Dialogue: 0,0:12:40.40,0:12:41.80,Default,,0,0,0,,so whenever they find a smart one,
+Dialogue: 0,0:12:41.92,0:12:45.52,Default,,0,0,0,,they send him to college,\Nwhere they remove his brain.
+Dialogue: 0,0:12:46.84,0:12:49.52,Default,,0,0,0,,That milkshake must be\Ngoing to your brain.
+Dialogue: 0,0:12:49.64,0:12:51.64,Default,,0,0,0,,You know I don't get\Nmilkshake headaches.
+Dialogue: 0,0:12:51.76,0:12:54.16,Default,,0,0,0,,Okay, then. You just crazy!
+Dialogue: 0,0:12:54.32,0:12:58.28,Default,,0,0,0,,Yeah! If colleges are really taking\Nall the smart kids' brains,
+Dialogue: 0,0:12:58.40,0:13:00.80,Default,,0,0,0,,then why haven't\Nthey sent me there?
+Dialogue: 0,0:13:02.68,0:13:07.24,Default,,0,0,0,,Look, we are going on\Na beach day with or without you.
+Dialogue: 0,0:13:07.52,0:13:09.48,Default,,0,0,0,,Fine! I'll go on my own!
+Dialogue: 0,0:13:09.60,0:13:11.76,Default,,0,0,0,,Enjoy your stupid beach day.
+Dialogue: 0,0:13:11.92,0:13:12.88,Default,,0,0,0,,Oh, yeah?
+Dialogue: 0,0:13:13.00,0:13:14.24,Default,,0,0,0,,Is that an order?
+Dialogue: 0,0:13:14.36,0:13:16.00,Default,,0,0,0,,As a matter of fact, it is.
+Dialogue: 0,0:13:16.72,0:13:18.32,Default,,0,0,0,,- Cool.\N- Yes, "cool."
+Dialogue: 0,0:13:25.40,0:13:28.08,Default,,0,0,0,,"Oh, that milkshake must be\Ngoing to your brain!!" Ha!
+Dialogue: 0,0:13:28.20,0:13:29.24,Default,,0,0,0,,Who needs 'em?
+Dialogue: 0,0:13:29.36,0:13:31.44,Default,,0,0,0,,I can complete\Nthis mission by myself.
+Dialogue: 0,0:13:33.12,0:13:34.64,Default,,0,0,0,,Let them play on some stupid beach
+Dialogue: 0,0:13:34.76,0:13:37.04,Default,,0,0,0,,while Nigel Uno saves the day.
+Dialogue: 0,0:13:38.40,0:13:39.96,Default,,0,0,0,,"Brainbridge university,
+Dialogue: 0,0:13:40.04,0:13:42.04,Default,,0,0,0,,the best place for brains."
+Dialogue: 0,0:13:42.92,0:13:45.60,Default,,0,0,0,,They probably think\Nthat's clever or something.
+Dialogue: 0,0:13:47.68,0:13:51.44,Default,,0,0,0,,"Sohcahtoa" sine equals\Nopposite over hypotenuse,
+Dialogue: 0,0:13:51.52,0:13:52.36,Default,,0,0,0,,cosine...
+Dialogue: 0,0:13:52.48,0:13:55.64,Default,,0,0,0,,Wait for it... wait for it.
+Dialogue: 0,0:13:55.76,0:13:57.52,Default,,0,0,0,,Equals opposite over adjacent...
+Dialogue: 0,0:13:57.68,0:13:58.88,Default,,0,0,0,,Now!
+Dialogue: 0,0:14:01.92,0:14:03.48,Default,,0,0,0,,The cosine of...
+Dialogue: 0,0:14:04.24,0:14:07.24,Default,,0,0,0,,minor with hydrochloric acid...
+Dialogue: 0,0:14:11.08,0:14:12.28,Default,,0,0,0,,Where would they keep a kid
+Dialogue: 0,0:14:12.40,0:14:15.40,Default,,0,0,0,,if they wanted\Nto take out his... brain?
+Dialogue: 0,0:14:15.84,0:14:17.56,Default,,0,0,0,,Hmm. Worth a shot.
+Dialogue: 0,0:14:35.52,0:14:39.24,Default,,0,0,0,,Directly related to\Nthe coefficient of...
+Dialogue: 0,0:14:46.04,0:14:47.56,Default,,0,0,0,,Ah! Let me see...
+Dialogue: 0,0:14:53.40,0:14:55.52,Default,,0,0,0,,Maybe you could give me some info
+Dialogue: 0,0:14:55.64,0:14:57.40,Default,,0,0,0,,as to where our young genius is.
+Dialogue: 0,0:15:04.04,0:15:08.24,Default,,0,0,0,,Welcome, Nigel Uno,\Nto the lair of...
+Dialogue: 0,0:15:08.36,0:15:11.52,Default,,0,0,0,,Professor XXXL!
+Dialogue: 0,0:15:12.32,0:15:15.56,Default,,0,0,0,,I should have known a villain as\Nsinister as you was behind this.
+Dialogue: 0,0:15:15.68,0:15:16.64,Default,,0,0,0,,Where's the kid?
+Dialogue: 0,0:15:16.76,0:15:17.56,Default,,0,0,0,,I made him up.
+Dialogue: 0,0:15:17.64,0:15:21.52,Default,,0,0,0,,You see, Nigel Uno,\Nit's your brain I want.
+Dialogue: 0,0:15:21.72,0:15:24.92,Default,,0,0,0,,And now, I've got\Nsomething planned for you.
+Dialogue: 0,0:15:42.32,0:15:43.24,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:43.32,0:15:45.04,Default,,0,0,0,,Go on, try it.
+Dialogue: 0,0:15:46.12,0:15:48.08,Default,,0,0,0,,You've got to be kidding me.
+Dialogue: 0,0:15:48.24,0:15:49.68,Default,,0,0,0,,Oh, no, no, no, no, no.
+Dialogue: 0,0:15:49.80,0:15:53.56,Default,,0,0,0,,You see, all my life,\NI've had but one glorious quest.
+Dialogue: 0,0:15:53.68,0:15:56.16,Default,,0,0,0,,To concoct the perfect snow cone.
+Dialogue: 0,0:15:56.28,0:15:59.12,Default,,0,0,0,,But, by a twist of cruel fate,
+Dialogue: 0,0:15:59.24,0:16:02.48,Default,,0,0,0,,I'm susceptible to agonising\Nice cream headaches.
+Dialogue: 0,0:16:03.40,0:16:04.92,Default,,0,0,0,,I needed a test subject
+Dialogue: 0,0:16:05.04,0:16:08.60,Default,,0,0,0,,who's immune to its\Ndebilitating icy sting.
+Dialogue: 0,0:16:08.72,0:16:11.00,Default,,0,0,0,,A test subject like you.
+Dialogue: 0,0:16:11.32,0:16:12.64,Default,,0,0,0,,So what do you say?
+Dialogue: 0,0:16:14.40,0:16:15.60,Default,,0,0,0,,Too blueberonic.
+Dialogue: 0,0:16:41.28,0:16:43.56,Default,,0,0,0,,This might be the one.
+Dialogue: 0,0:16:45.16,0:16:46.08,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:16:46.44,0:16:47.48,Default,,0,0,0,,Well?
+Dialogue: 0,0:16:47.64,0:16:48.92,Default,,0,0,0,,It... it's...
+Dialogue: 0,0:16:49.04,0:16:49.96,Default,,0,0,0,,Yes?
+Dialogue: 0,0:16:50.16,0:16:51.12,Default,,0,0,0,,It's...
+Dialogue: 0,0:16:56.04,0:16:57.20,Default,,0,0,0,,No!
+Dialogue: 0,0:16:58.56,0:16:59.96,Default,,0,0,0,,Ah! Numbuh 5!
+Dialogue: 0,0:17:00.08,0:17:02.44,Default,,0,0,0,,Don't talk.\NWe're getting you out of here.
+Dialogue: 0,0:17:02.56,0:17:03.72,Default,,0,0,0,,What? No!
+Dialogue: 0,0:17:03.84,0:17:05.52,Default,,0,0,0,,You can thank us later.
+Dialogue: 0,0:17:05.92,0:17:07.64,Default,,0,0,0,,All yours, Numbuh 3.
+Dialogue: 0,0:17:07.80,0:17:08.96,Default,,0,0,0,,Okay.
+Dialogue: 0,0:17:14.12,0:17:17.00,Default,,0,0,0,,We're out of here! Go, go, go, go!
+Dialogue: 0,0:17:17.12,0:17:19.16,Default,,0,0,0,,Come back here with my test subject!
+Dialogue: 0,0:17:19.28,0:17:20.44,Default,,0,0,0,,He's mine!
+Dialogue: 0,0:17:21.76,0:17:26.04,Default,,0,0,0,,I can't let them escape,\Nnot when I'm so close.
+Dialogue: 0,0:17:26.48,0:17:28.56,Default,,0,0,0,,You guys are\Nsupposed to be at the beach.
+Dialogue: 0,0:17:28.68,0:17:29.44,Default,,0,0,0,,Listen to him.
+Dialogue: 0,0:17:29.56,0:17:31.80,Default,,0,0,0,,It sounds like they\Nalready took his brain.
+Dialogue: 0,0:17:38.00,0:17:40.96,Default,,0,0,0,,Give me back my test subject!
+Dialogue: 0,0:17:45.44,0:17:48.12,Default,,0,0,0,,Whoa! Who ordered the calamari?
+Dialogue: 0,0:17:48.40,0:17:50.00,Default,,0,0,0,,Go get him, Numbuh 3!
+Dialogue: 0,0:17:50.12,0:17:51.76,Default,,0,0,0,,Okey-doky!
+Dialogue: 0,0:17:54.20,0:17:56.20,Default,,0,0,0,,Please, you shouldn't be doing this.
+Dialogue: 0,0:17:57.36,0:18:00.24,Default,,0,0,0,,Trying to escape\Nthrough a tight squeeze, eh?
+Dialogue: 0,0:18:00.36,0:18:03.00,Default,,0,0,0,,Well, think again!
+Dialogue: 0,0:18:04.36,0:18:05.56,Default,,0,0,0,,Evasive action!
+Dialogue: 0,0:18:16.52,0:18:18.28,Default,,0,0,0,,Come on, don't just sit there!
+Dialogue: 0,0:18:18.40,0:18:21.48,Default,,0,0,0,,Listen to me. I want to go back.
+Dialogue: 0,0:18:21.60,0:18:25.08,Default,,0,0,0,,Ohh, they really did\Ntake your brain, didn't they?
+Dialogue: 0,0:18:27.80,0:18:29.52,Default,,0,0,0,,There you are!
+Dialogue: 0,0:18:33.96,0:18:36.48,Default,,0,0,0,,Now, let's get back to the lab so...
+Dialogue: 0,0:18:38.12,0:18:39.60,Default,,0,0,0,,Hi, squiddy.
+Dialogue: 0,0:18:42.28,0:18:43.36,Default,,0,0,0,,Say "cheese"!
+Dialogue: 0,0:18:46.56,0:18:48.52,Default,,0,0,0,,You annoying little gnat!
+Dialogue: 0,0:18:49.04,0:18:51.20,Default,,0,0,0,,Now you're in for a shock!
+Dialogue: 0,0:18:52.64,0:18:53.84,Default,,0,0,0,,Stay still, why don't you?
+Dialogue: 0,0:18:53.96,0:18:55.08,Default,,0,0,0,,Missed me.
+Dialogue: 0,0:18:58.56,0:19:00.64,Default,,0,0,0,,Oopsy. Sorry, Numbuh 1.
+Dialogue: 0,0:19:13.08,0:19:14.96,Default,,0,0,0,,The tollbooth is clear!
+Dialogue: 0,0:19:15.08,0:19:17.44,Default,,0,0,0,,Exact change now, Numbuh 4!
+Dialogue: 0,0:19:17.56,0:19:18.40,Default,,0,0,0,,Right!
+Dialogue: 0,0:19:22.16,0:19:25.20,Default,,0,0,0,,Almost there, guys.\NCome on, come on.
+Dialogue: 0,0:19:25.52,0:19:27.88,Default,,0,0,0,,All right! We're going to make it!
+Dialogue: 0,0:19:28.00,0:19:29.64,Default,,0,0,0,,Hold it right there!
+Dialogue: 0,0:19:29.76,0:19:33.60,Default,,0,0,0,,Give me the kid, or I'll\Nfreeze your little pea brains.
+Dialogue: 0,0:19:33.92,0:19:36.36,Default,,0,0,0,,Do what he says. Please.
+Dialogue: 0,0:19:36.48,0:19:37.56,Default,,0,0,0,,No way!
+Dialogue: 0,0:19:38.28,0:19:39.28,Default,,0,0,0,,Huh?
+Dialogue: 0,0:19:48.24,0:19:49.56,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:19:51.60,0:19:53.32,Default,,0,0,0,,No, no, no!
+Dialogue: 0,0:19:53.44,0:19:56.40,Default,,0,0,0,,All my work depends on his brain!
+Dialogue: 0,0:19:56.52,0:20:00.04,Default,,0,0,0,,That's it! Prepare to be kid-cicled!
+Dialogue: 0,0:20:02.44,0:20:04.48,Default,,0,0,0,,If I can't make\Nthe perfect snow cone,
+Dialogue: 0,0:20:04.60,0:20:06.56,Default,,0,0,0,,I'll make the perfect kid cone.
+Dialogue: 0,0:20:06.68,0:20:07.68,Default,,0,0,0,,Why, I'll...
+Dialogue: 0,0:20:08.72,0:20:10.52,Default,,0,0,0,,I've had it with you!
+Dialogue: 0,0:20:11.80,0:20:14.40,Default,,0,0,0,,You meddling mob! Perturbing pests!
+Dialogue: 0,0:20:14.52,0:20:17.00,Default,,0,0,0,,Hold still, you malicious mosquito!
+Dialogue: 0,0:20:17.12,0:20:19.12,Default,,0,0,0,,You agitating Bumblebee! You...
+Dialogue: 0,0:20:20.20,0:20:24.80,Default,,0,0,0,,Pretty flying fairy birdy-bird.
+Dialogue: 0,0:20:27.40,0:20:29.04,Default,,0,0,0,,Go, go, go, go!
+Dialogue: 0,0:20:33.32,0:20:35.80,Default,,0,0,0,,No! No! Come back!
+Dialogue: 0,0:20:35.92,0:20:37.40,Default,,0,0,0,,Please!
+Dialogue: 0,0:20:37.52,0:20:40.40,Default,,0,0,0,,My snow cone research!
+Dialogue: 0,0:20:40.52,0:20:42.12,Default,,0,0,0,,Noooo!
+Dialogue: 0,0:20:45.56,0:20:46.48,Default,,0,0,0,,No.
+Dialogue: 0,0:20:50.84,0:20:52.64,Default,,0,0,0,,Man, what is his problem?
+Dialogue: 0,0:20:52.76,0:20:53.68,Default,,0,0,0,,If it wasn't for us,
+Dialogue: 0,0:20:53.80,0:20:56.36,Default,,0,0,0,,he'd still be trapped\Nat that brain-drain place.
+Dialogue: 0,0:20:56.48,0:20:58.48,Default,,0,0,0,,Aw, don't worry about it.
+Dialogue: 0,0:20:58.64,0:21:02.92,Default,,0,0,0,,I'll bet he's thinking of\Na way to thank us, as we speak.
+Dialogue: 0,0:21:05.04,0:21:06.48,Default,,0,0,0,,Those idiots.
+Dialogue: 0,0:21:06.60,0:21:09.84,Default,,0,0,0,,That last snow cone was perfect.
